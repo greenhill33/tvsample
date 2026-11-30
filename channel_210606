@@ -460,6 +460,9 @@
 <item  group="網搜" name="網搜動漫" type="tvGrid" draw="dongmanju.webp" show="false" link="['uk#t=20','sd#t=30','bd#t=30']"
 	 url="https://2.bp.blogspot.com/-f_2cOxUS3lM/W0BqGIPV3xI/AAAAAAAAAmM/79XAzHvJR1kup1SDbFkSdpz-DUvddUf0ACLcBGAs/s320/dongman.png"
 	 description="採集資源網"/>
+<item  group="網搜" name="網搜AI劇" type="tvGrid" draw="aiju.webp" show="false" link="['lz#t=52','ff#t=36']"
+	 url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfbsNKLRGXqINGgG0OHKqMXig7um3MOokdexUzWRobU2e90i6i6NbvKwzdNoQdgF7kC-zI_rHtjml2171WNwYJbYEFP8WK8ZSBP0SnxaAl78E212Jv_prAp_njVb8MrcyJkoMdBhl4z7FtKhELTr6hz7G_-M4yjDDWck6CdT0s8zAyefRxu6ZafOk9XRTd/s320/aiju.jpg"
+	 description="採集資源網"/>
 <item  group="網搜" name="網搜綜藝節目" type="tvGrid" draw="zhongyiju.webp" show="false" link="['uk#t=3']"
 	 url="https://4.bp.blogspot.com/-Z2-9MU4BoXs/WwGRj-FK9mI/AAAAAAAAAlU/DQA0GCp3OskTQ_WH13yx3pyNE4ue_6SXwCLcBGAs/s320/wszhongyi.png"
 	 description="採集資源網"/>
